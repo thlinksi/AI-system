@@ -1,0 +1,23 @@
+part,model,setting,metric,value
+minigpt,minigpt_v1,vocab=3000 ctx=64 layers=4,val_loss,4.190596103668213
+minigpt,minigpt_v1,same,val_bits_per_char,1.7383314935717933
+minigpt,minigpt_v2,vocab=1000 ctx=64 layers=4,val_loss,3.2068698406219482
+minigpt,minigpt_v2,same,val_bits_per_char,1.830602159590887
+minigpt,minigpt_v3,vocab=3000 ctx=64 layers=2,val_loss,4.334548473358154
+minigpt,minigpt_v3,same,val_bits_per_char,1.7980454177047518
+minigpt,minigpt_v4,vocab=3000 ctx=128 layers=4,val_loss,4.218358039855957
+minigpt,minigpt_v4,same,val_bits_per_char,1.7498476232115463
+sentiment,xlmr,поріг 0.5 (база),accuracy,1.0
+sentiment,xlmr,поріг 0.5 (база),f1,1.0
+sentiment,distil,поріг 0.5 (база),accuracy,0.85
+sentiment,distil,поріг 0.5 (база),f1,0.8421052631578947
+sentiment,stars,поріг 0.5 (база),accuracy,0.9
+sentiment,stars,поріг 0.5 (база),f1,0.9
+sentiment,xlmr,поріг 0.3,accuracy,1.0
+sentiment,xlmr,поріг 0.3,f1,1.0
+sentiment,xlmr,поріг 0.7,accuracy,1.0
+sentiment,xlmr,поріг 0.7,f1,1.0
+sentiment,xlmr,strict3,accuracy,0.95
+sentiment,xlmr,strict3,f1,0.9473684210526315
+sentiment,xlmr,max_length=8,accuracy,0.9
+sentiment,xlmr,max_length=8,f1,0.8888888888888888
